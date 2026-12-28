@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Join Our Telegram Channel</title>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1850190782690616');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1850190782690616&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #05070d;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.landing {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+  background: radial-gradient(circle at top, #142d4a, #05070d 70%);
+}
+
+.content {
+  width: 100%;
+  max-width: 450px;
+}
+
+.logo {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 30px;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #cbd5e1;
+  margin-bottom: 25px;
+}
+
+.join-btn {
+  display: block;
+  width: 100%;
+  padding: 17px 15px;
+  border-radius: 12px;
+  background: #229ED9;
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 5px 25px #229ed966;
+}
+
+.join-btn:active {
+  transform: scale(.97);
+}
+
+.note {
+  margin-top: 18px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="landing">
+  <div class="content">
+    <div class="logo">✈️</div>
+
+    <h1>Join Our Official Telegram Channel</h1>
+
+    <p>
+      Get the latest updates, information and important
+      notifications directly on Telegram.
+    </p>
+
+    <a
+      href="https://t.me/+ig-uwhKD2eE1NmM1"
+      class="join-btn"
+      id="telegramJoinBtn"
+      target="_blank"
+      rel="noopener noreferrer">
+      JOIN TELEGRAM NOW
+    </a>
+
+    <div class="note">
+      Click the button above to join our Telegram channel.
+    </div>
+
+  </div>
+</div>
+<!-- TELEGRAM BUTTON TRACKING -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+  var telegramBtn = document.getElementById('telegramJoinBtn');
+
+  if (telegramBtn) {
+    telegramBtn.addEventListener('click', function() {
+
+      if (typeof fbq === 'function') {
+
+        fbq('track', 'Contact', {
+          content_name: 'Telegram Join Button'
+        });
+
+        fbq('trackCustom', 'TelegramJoinClick');
+
+      }
+
+    });
+  }
+
+});
+</script>
+
+</body>
+</html>
